@@ -4,4 +4,4 @@
 # Press Double Shift to search everywhere for classes, files, tool windows, actions, and settings.
 
 
-print("I just changed this code here.")
+print("Hello from both Branch A and Branch B!")
